@@ -1,0 +1,292 @@
+
+:root {
+  --primary: #1677ff;
+  --bg: #F8F9FB;
+  --text-main: #1a1a1a;
+  --text-secondary: #666;
+  --border-light: #e8e8e8;
+  --card-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-container {
+  padding: 24px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.page-header h1 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #1a1a1a;
+}
+
+.dashboard-layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.form-column {
+  flex: 2;
+}
+
+.chat-column {
+  flex: 1;
+  position: sticky;
+  top: 24px;
+}
+
+/* Card Styling */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+  border: 1px solid var(--border-light);
+}
+
+.main-form {
+  padding: 24px;
+}
+
+.card-header {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+}
+
+/* Form Grid */
+.form-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.flex-2 { flex: 2; }
+.flex-1 { flex: 1; }
+.full-width { width: 100%; margin-bottom: 20px; }
+
+label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+input, select, textarea {
+  padding: 10px 12px;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.1);
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Voice Note Button */
+.voice-note-btn {
+  width: auto;
+  background: #f5f5f5;
+  border: 1px solid #d9d9d9;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  transition: background 0.2s;
+}
+
+.voice-note-btn:hover {
+  background: #eeeeee;
+}
+
+/* Assets Section */
+.assets-section {
+  margin-bottom: 24px;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.asset-box {
+  background: #ffffff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.asset-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+}
+
+.asset-action-btn {
+  background: #f0f0f0;
+  border: 1px solid #d9d9d9;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.asset-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 24px;
+}
+
+.empty-text {
+  font-size: 12px;
+  color: #999;
+  font-style: italic;
+}
+
+.asset-tag {
+  background: #f0f5ff;
+  color: #1d39c4;
+  border: 1px solid #adc6ff;
+  padding: 2px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.asset-tag.sample {
+  background: #f6ffed;
+  color: #389e0d;
+  border-color: #b7eb8f;
+}
+
+/* Sentiment Selection */
+.sentiment-options {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.sentiment-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.sentiment-circle {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ddd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.sentiment-circle .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.sentiment-label.active .text {
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.sentiment-label .emoji { font-size: 18px; }
+.sentiment-label .text { font-size: 14px; color: #666; }
+
+/* AI Suggestions */
+.ai-suggestions-list {
+  margin-top: 12px;
+  margin-bottom: 24px;
+}
+
+.ai-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.ai-suggestions-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.ai-suggestions-list li {
+  font-size: 13px;
+  color: #1677ff;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ai-suggestions-list li::before {
+  content: "•";
+  font-weight: bold;
+}
+
+/* Save Button */
+.save-btn-large {
+  width: 100%;
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.save-btn-large:hover {
+  background: #0958d9;
+}
